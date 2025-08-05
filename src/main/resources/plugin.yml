@@ -1,0 +1,5 @@
+name: PokeSpawn
+version: '1.0'
+main: lt.plugin.Main
+api-version: '1.21'
+authors: [ Laotou ]
